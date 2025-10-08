@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <!-- build a survey form -->
+        <h1 id="title">Build a survey form</h1>
+        <p id="description">Lorem ipsum dolor sit amet.</p>
+        <form id="survey-form">
+            <label for id="name-label">#name-label</label>
+            <input type="text" id="name" placeholder="name" required>
+            <label for id="email-label">#email-label</label>
+            <input type="email" id="email" placeholder="email" required>
+            <label for id="number-label">#number-label</label>
+            <input type="number" id="number" min="10" max="30"
+                placeholder="number" required>
+
+            <from id="survey-form">
+                <select name id="dropdown">
+                    <option value="student">Student</option>
+                    <option value="teacher">Teacher</option>
+                </select>
+                <input type="radio" name="gender" value="male">
+                <input type="radio" name="gender" value="female">
+            </from>
+            <form action id="survey-form">
+                <input type="checkbox" name="hoby" value="reading">
+                <input type="checkbox" name="hoby" value="sports">
+                <textarea name="hoby" id></textarea>
+                <input id="submit" type="submit" value="kirim">
+            </form>
+        </form>
+    </body>
+</html>
